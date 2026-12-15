@@ -4,11 +4,11 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sasugamer"><img src="https://www.gitskins.com/api/section/hero?username=sasugamer&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163132137%3Fu%3D44109b00fc737ec13dba5d14056d8a67c7231d4d%26v%3D4" alt="sasugamer hero visual" /></a>
 </p>
 
-**Andreas Wiese** · Frontend or full-stack engineer
+**Andreas Wiese** · Professional System Engineer
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Professional System Engineer
 LOCATION    = Berlin
 PUBLIC_REPOS = 2
 COMMUNITY   = 0 followers</code></pre>
